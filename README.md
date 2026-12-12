@@ -8,7 +8,7 @@ This app allows users to explore trends in:
 * Sugar withdrawals
 * Millsite and Wholesale market prices
 
-**View SugarStatsPH Web App**: https://romaisablbgn.github.io/sugarstats-ph
+**Try SugarStatsPH Web App**: https://romaisablbgn.github.io/sugarstats-ph
 
 **View source data**: https://www.sra.gov.ph/historicalStatistics/index
 
@@ -131,9 +131,7 @@ The information presented in SugarStatsPH should therefore be used as a referenc
 
 ## Contributor Guide
 
-Contributions, corrections, and suggestions are welcome.
-
-You may fork this repository and modify or improve any part of the project. Contributions may include:
+Contributions, corrections, and suggestions are welcome. You may fork this repository and modify or improve any part of the project such as:
 
 * Correcting data extraction or cleaning errors
 * Adding missing historical reports
