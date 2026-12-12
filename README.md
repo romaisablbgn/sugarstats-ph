@@ -32,6 +32,22 @@ SugarStatsPH is designed to help Philippine sugar industry stakeholders and the 
 - How do sugar prices move alongside monthly production and withdrawals?
 - Which months or crop years show notable increases, declines, or unusual gaps in production, withdrawals, or prices?
 
+## How to Run Locally
+
+SugarStatsPH requires Python 3.12 or later. Install the project dependencies and start the marimo app with:
+
+```bash
+python -m venv .venv
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+# macOS/Linux
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+marimo run app/sugarstats_app.py
+```
+
+The PDF extraction scripts use `tabula-py`, which also requires a Java runtime installed separately.
+
 ## How to Use SugarStatsPH
 
 1. **Review the annual overview.**  
