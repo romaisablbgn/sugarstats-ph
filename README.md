@@ -34,7 +34,7 @@ SugarStatsPH is designed to help Philippine sugar industry stakeholders and the 
 
 ## How to Run Locally
 
-SugarStatsPH requires Python 3.12 or later. Install the project dependencies and start the marimo app with:
+SugarStatsPH requires Python 3.12 or later. Install the project dependencies and start the marimo package:
 
 ```bash
 python -m venv .venv
@@ -46,7 +46,7 @@ python -m pip install -r requirements.txt
 marimo run app/sugarstats_app.py
 ```
 
-The PDF extraction scripts use `tabula-py`, which also requires a Java runtime installed separately.
+Note: The PDF extraction scripts use `tabula-py`, which also requires a Java runtime installed separately.
 
 ## How to Use SugarStatsPH
 
