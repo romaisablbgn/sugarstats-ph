@@ -145,17 +145,4 @@ Users should consider the following limitations when interpreting the data from 
 
 The information presented in SugarStatsPH should therefore be used as a reference for exploration and further analysis rather than as the sole basis for policy, financial, or commercial decisions.
 
-## Contributor Guide
-
-Contributions, corrections, and suggestions are welcome. You may fork this repository and modify or improve any part of the project such as:
-
-* Correcting data extraction or cleaning errors
-* Adding missing historical reports
-* Improving documentation
-* Adding new visualizations or analytical features
-* Improving accessibility and user experience
-* Reporting inconsistencies between the app and the original SRA reports
-
-To propose a change, you may open an issue or submit a pull request through this repository.
-
-For questions or error reports, email me at [romaisablbgn@gmail.com](mailto:romaisablbgn@gmail.com).
+_Disclosure: This project used OpenAI Codex as AI assistance to help design, draft, and implement core features, with all final code reviewed by a human._
