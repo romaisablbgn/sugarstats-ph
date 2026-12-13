@@ -32,7 +32,20 @@ SugarStatsPH is designed to help Philippine sugar industry stakeholders and the 
 - How do sugar prices move alongside monthly production and withdrawals?
 - Which months or crop years show notable increases, declines, or unusual gaps in production, withdrawals, or prices?
 
-## How to Run Locally
+## Use it as an agent skill
+
+SugarStatsPH is also available as a free skill on [Agensi](https://www.agensi.io/skills/sugarstats-ph), so you can query the data from an AI agent such as Claude Code, Cursor or Codex CLI instead of opening the dashboard.
+
+1. Connect your agent to the Agensi MCP (setup instructions are on the listing page).
+2. Sign in to Agensi when your agent shows the link.
+3. Ask a question about Philippine sugar, for example:
+   - "How did raw sugar production change over the last five crop years?"
+   - "Compare millsite and Metro Manila wholesale sugar prices for the latest crop year."
+   - "In which months of crop year 2022-2023 did withdrawals exceed production?"
+
+The skill uses the same processed data as the web app and is subject to [limitations](#limitations) specified in this file.
+
+## How to run locally
 
 SugarStatsPH requires Python 3.12 or later. Install the project dependencies and start the marimo package:
 
@@ -48,7 +61,7 @@ marimo run app/sugarstats_app.py
 
 Note: The PDF extraction scripts use `tabula-py`, which also requires a Java runtime installed separately.
 
-## How to Use SugarStatsPH
+## How to use SugarStatsPH web app
 
 1. **Review the annual overview.**  
    The overview table provides an at-a-glance comparison of annual raw and refined sugar production, annual raw and refined sugar withdrawals, average millsite prices, and average wholesale market prices. Scroll through the table to review figures from different crop years.
@@ -76,7 +89,7 @@ Note: The PDF extraction scripts use `tabula-py`, which also requires a Java run
    After selecting and reviewing the data, click the **Download PDF Report** button to save an A4-sized PDF copy of your generated report.
 
 
-## Key Terms
+## Key terms
 
 | Term                | Definition                                                                                                                                                                                                                                                      |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -94,7 +107,7 @@ Note: The PDF extraction scripts use `tabula-py`, which also requires a Java run
 | **Wholesale Market Price** | The average wholesale prices (Php/LKg) of raw and refined sugar in Metro Manila.|
 
 
-## Data Sources and Processing
+## Data sources and processing
 
 The primary data source is the Sugar Regulatory Administration (SRA) historical sugar statistics: https://www.sra.gov.ph/historicalStatistics/index
 
