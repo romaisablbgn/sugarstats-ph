@@ -142,7 +142,6 @@ Users should consider the following limitations when interpreting the data from 
 
    The Philippine sugar industry also uses “C” and “E” classifications. “C” sugar refers to reserve sugar, which includes imported sugar that is initially classified as “C” and cannot be sold, used, or circulated in the Philippines unless it is reclassified as “B” domestic sugar. “E” sugar refers to sugar allocated for accredited food processors and manufacturers producing sugar-based products for export. For the purposes of SugarStatsPH, only the “A,” “B,” and “D” classifications that appear in the processed historical reports are presented.
 
-
 The information presented in SugarStatsPH should therefore be used as a reference for exploration and further analysis rather than as the sole basis for policy, financial, or commercial decisions.
 
 _Disclosure: This project used OpenAI Codex as AI assistance to help design, draft, and implement core features, with all final code reviewed by a human._
